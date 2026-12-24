@@ -1,0 +1,54 @@
+schema_version: "1.0"
+
+package:
+  id: "business.hisabpro"
+  name: "HisabPro ERP"
+  version: "0.1.8"
+  description: "Modern desktop ERP, GST invoicing, and accounting software built for small and medium enterprises."
+  publisher: "Tara Rajchandra"
+  license: "Proprietary"
+  homepage: "https://hisabpro.com"
+  repository: "https://github.com/tararajchandra/HisabPro-ERP-Release"
+  categories:
+    - Business
+    - Productivity
+  tags:
+    - erp
+    - accounting
+    - gst
+    - invoicing
+    - inventory
+
+platform:
+  os: "windows"
+  architectures:
+    - "x64"
+  minimum_windows_version: "10"
+
+release:
+  channel: "stable"
+  release_date: "2026-12-12"
+
+artifacts:
+  - id: "windows-x64-nsis"
+    type: "exe"
+    url: "https://github.com/tararajchandra/HisabPro-ERP-Release/releases/download/0.1.8/HisabPro_0.1.8_x64-setup.exe"
+    sha256: "ac33b0d1ed5a1a8e24ed4ea9b11afb6d4e34d11260ea74792590aedce56d4fae"
+    size: 36920416
+
+installation:
+  type: "exe"
+  artifact: "windows-x64-nsis"
+  scope: "user"
+  arguments:
+    - "/S"
+  timeout_seconds: 600
+
+uninstallation:
+  type: "registry"
+  detect:
+    registry_path: "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\HisabPro"
+
+updates:
+  strategy: "version"
+  channel: "stable"
