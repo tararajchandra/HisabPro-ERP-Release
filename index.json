@@ -1,13 +1,13 @@
 {
   "repository_id": "hisabpro-repo",
   "version": 1,
-  "generated_at": "2026-12-26T17:36:12.639Z",
+  "generated_at": "2027-01-01T05:05:53.438Z",
   "packages": [
     {
       "id": "business.hisabpro",
       "name": "HisabPro ERP",
       "publisher": "Tara Rajchandra",
-      "latest_version": "3.3.1",
+      "latest_version": "3.4.0",
       "description": "Modern desktop ERP, GST invoicing, and accounting software built for small and medium enterprises.",
       "categories": [
         "Business",
@@ -21,8 +21,28 @@
         "inventory"
       ],
       "icon_url": "https://raw.githubusercontent.com/tararajchandra/Hisabpro_tara/main/src-tauri/icons/icon.png",
-      "manifest_path": "manifests/3.3.1.yaml",
+      "manifest_path": "manifests/3.4.0.yaml",
       "versions": [
+        {
+          "version": "3.4.0",
+          "manifest_path": "manifests/3.4.0.yaml",
+          "release_date": "2027-01-01"
+        },
+        {
+          "version": "3.3.4",
+          "manifest_path": "manifests/3.3.4.yaml",
+          "release_date": "2026-12-27"
+        },
+        {
+          "version": "3.3.3",
+          "manifest_path": "manifests/3.3.3.yaml",
+          "release_date": "2026-12-27"
+        },
+        {
+          "version": "3.3.2",
+          "manifest_path": "manifests/3.3.2.yaml",
+          "release_date": "2026-12-27"
+        },
         {
           "version": "3.3.1",
           "manifest_path": "manifests/3.3.1.yaml",
